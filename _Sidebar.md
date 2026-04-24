@@ -1,4 +1,4 @@
-* Compats
+* [Mod Compats](https://github.com/Python-Sargent/Characters/wiki/Compatibility-With-Other-Mods)
     * SkinsDB (TODO)
     * 3D Armor (TODO)
 * Characters
